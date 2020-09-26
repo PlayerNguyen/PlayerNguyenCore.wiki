@@ -42,3 +42,6 @@ dependencies {
 ```
 ## Other
 - Visit https://jitpack.io/#PlayerNguyen/PlayerNguyenCore for more implementation.
+
+# Import by using the manual way
+Just download/clone the source code and put it into your plugin source code.
