@@ -38,7 +38,7 @@ dependencies {
     implementation 'com.github.PlayerNguyen:PlayerNguyenCore:{version}'
 }
 ```
-## Another
+## Other
 - Visit https://jitpack.io/#PlayerNguyen/PlayerNguyenCore for more implementation.
 
 
