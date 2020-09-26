@@ -1,15 +1,6 @@
-<ul>
-    <li>
-        <a href="https://github.com/PlayerNguyen/PlayerNguyenCore/wiki/Main-Page">Main page</a>
-        <ul>
-            <li>
-                <a href="https://github.com/PlayerNguyen/PlayerNguyenCore/wiki/Dependencies-the-library-to-your-plugin">Dependencies the library to your plugin</a>
-                <ul>
-                    <li>
-                        <a href="https://github.com/PlayerNguyen/PlayerNguyenCore/wiki/Dependencies-the-library-to-your-plugin#import-with-java-build-tool">Import with Java Build Tool</a>
-                    </li>
-                </ul>
-            </li>
-        </ul>
-    </li>
-</ul>
+**Project structure**
+- [How to import](https://github.com/PlayerNguyen/PlayerNguyenCore/wiki/Import-the-library-into-your-plugin)
+  - [Import with Java Build Tool](https://github.com/PlayerNguyen/PlayerNguyenCore/wiki/Import-the-library-into-your-plugin#import-with-java-build-tool)
+    - [Maven](https://github.com/PlayerNguyen/PlayerNguyenCore/wiki/Import-the-library-into-your-plugin#maven)
+    - [Gradle](https://github.com/PlayerNguyen/PlayerNguyenCore/wiki/Import-the-library-into-your-plugin#gradle)
+    - [Other](https://github.com/PlayerNguyen/PlayerNguyenCore/wiki/Import-the-library-into-your-plugin#another)
